@@ -14,9 +14,13 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/afanasev" target="_blank" rel="noopener"&gt;GitHub&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://www.linkedin.com/in/afanasev/" target="_blank" rel="noopener"&gt;LinkedIn&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Projects</title><link>https://afanasev.net/projects/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://afanasev.net/projects/</guid><description>&lt;h2 id="sekret"&gt;&lt;a href="https://github.com/aafanasev/sekret" target="_blank" rel="noopener"&gt;Sekret&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;A Kotlin compiler plugin that excludes specific properties of data classes from the generated toString() method.&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>Projects</title><link>https://afanasev.net/projects/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://afanasev.net/projects/</guid><description>&lt;h2 id="oton-fm"&gt;&lt;a href="https://oton.fm/" target="_blank" rel="noopener"&gt;OTON FM&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Online radio app for Android and iOS. Сахалыы онлайн радио.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://play.google.com/store/apps/details?id=net.afanasev.otonfm" target="_blank" rel="noopener"&gt;Google Play&lt;/a&gt; · &lt;a href="https://apps.apple.com/us/app/oton-fm/id6745034507" target="_blank" rel="noopener"&gt;App Store&lt;/a&gt; · &lt;a href="https://github.com/aafanasev/otonfm" target="_blank" rel="noopener"&gt;Source code&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="sakha-wordle"&gt;&lt;a href="https://wordle.afanasev.net/" target="_blank" rel="noopener"&gt;Sakha Wordle&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;A clone of Wordle game in Sakha language. Сахалыы Wordle оонньуу.&lt;/p&gt;
-&lt;h2 id="otonfm"&gt;&lt;a href="https://play.google.com/store/apps/details?id=net.afanasev.otonfm" target="_blank" rel="noopener"&gt;Oton.FM&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Online radio app for Android. Сахалыы онлайн радио.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;a href="https://github.com/aafanasev/sakha-wordle" target="_blank" rel="noopener"&gt;Source code&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="sekret"&gt;&lt;a href="https://github.com/aafanasev/sekret" target="_blank" rel="noopener"&gt;Sekret&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;A Kotlin compiler plugin that excludes specific properties of data classes from the generated toString() method.&lt;/p&gt;
+&lt;h2 id="kistelen"&gt;&lt;a href="https://github.com/aafanasev/kistelen" target="_blank" rel="noopener"&gt;Kistelen&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Sekret for Rust: a derive macro that keeps sensitive struct fields out of &lt;code&gt;Debug&lt;/code&gt; output. &lt;em&gt;Kistelen&lt;/em&gt; (кистэлэҥ) is the Sakha word for &lt;em&gt;secret&lt;/em&gt;.&lt;/p&gt;</description></item></channel></rss>
